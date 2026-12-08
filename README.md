@@ -5,7 +5,7 @@
 
 - 脚本源码：[`原页面打开-增强版.user.js`](./原页面打开-增强版.user.js)
 - 直接安装（GitHub）：<https://raw.githubusercontent.com/GTX300011/bilibili_Open_the_original_page/main/原页面打开-增强版.user.js>
-- Greasy Fork：<https://greasyfork.org/zh-CN/scripts/PLACEHOLDER>
+- Greasy Fork：<https://greasyfork.org/zh-CN/scripts/609689>
 
 原脚本：<https://greasyfork.org/zh-CN/scripts/396288>（v0.2，只改 `target`）
 
